@@ -1,0 +1,14 @@
+package p10;
+
+class P101 extends Thread {
+    @Override
+    public void run()
+    {
+        int i = 50;
+        for (int j=0;j<=i;j++){
+            if(!(j%2==0)){
+                System.out.println(j);
+            }
+        }
+    }
+}
